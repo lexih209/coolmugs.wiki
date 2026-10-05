@@ -2,7 +2,7 @@ Included both shop and home page mobile readiness screenshots
 
 
 **# PC View:**
-<img width="1916" height="1033" alt="PC VIEW-HOME" src="https://github.com/user-attachments/assets/0f7845f4-4d5a-42d6-960d-96cc1d7853fa" />
+<img width="850" alt="PC VIEW-HOME" src="https://github.com/user-attachments/assets/0f7845f4-4d5a-42d6-960d-96cc1d7853fa" />
 
 <img width="1916" height="1024" alt="PC VIEW-SHOP" src="https://github.com/user-attachments/assets/fcb45da5-a142-4e9a-a023-727fdbe90a4a" />
 

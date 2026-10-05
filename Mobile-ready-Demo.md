@@ -8,7 +8,7 @@ Included both shop and home page mobile readiness screenshots
 
 
 
-**# Medium View:**
+**# Medium View/Half Screen:**
 
 
 <img width="600" alt="MEDIUM VIEW-HOME" src="https://github.com/user-attachments/assets/d514dd10-dade-4f5b-8b83-96411c7a7fb0" />

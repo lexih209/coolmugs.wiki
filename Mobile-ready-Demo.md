@@ -22,9 +22,9 @@ Included both shop and home page mobile readiness screenshots
 
 Note: Navigation buttons collapse into a menu
 
-<img width="500" height="1020" alt="MOBILE VIEW-HOME" src="https://github.com/user-attachments/assets/54bf3cc4-36d6-4128-951a-f8974f361c9c" />
+<img width="300" alt="MOBILE VIEW-HOME" src="https://github.com/user-attachments/assets/54bf3cc4-36d6-4128-951a-f8974f361c9c" />
 
-<img width="490" height="1016" alt="MOBILE VIEW-SHOP" src="https://github.com/user-attachments/assets/f63b32d3-94c1-4581-97dd-4abf604fe378" />
+<img width="300" alt="MOBILE VIEW-SHOP" src="https://github.com/user-attachments/assets/f63b32d3-94c1-4581-97dd-4abf604fe378" />
 
 
 ***

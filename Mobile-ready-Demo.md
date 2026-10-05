@@ -9,9 +9,11 @@ Included both shop and home page mobile readiness screenshots
 
 
 **# Medium View:**
-<img width="400" alt="MEDIUM VIEW-HOME" src="https://github.com/user-attachments/assets/d514dd10-dade-4f5b-8b83-96411c7a7fb0" />
 
-<img width="400" alt="MEDIUM VIEW-SHOP" src="https://github.com/user-attachments/assets/5ef554e6-ae05-41ac-a9ca-241f9007e400" />
+
+<img width="600" alt="MEDIUM VIEW-HOME" src="https://github.com/user-attachments/assets/d514dd10-dade-4f5b-8b83-96411c7a7fb0" />
+
+<img width="600" alt="MEDIUM VIEW-SHOP" src="https://github.com/user-attachments/assets/5ef554e6-ae05-41ac-a9ca-241f9007e400" />
 
 
 

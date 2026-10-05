@@ -4,14 +4,14 @@ Included both shop and home page mobile readiness screenshots
 **# PC View:**
 <img width="850" alt="PC VIEW-HOME" src="https://github.com/user-attachments/assets/0f7845f4-4d5a-42d6-960d-96cc1d7853fa" />
 
-<img width="350" alt="PC VIEW-SHOP" src="https://github.com/user-attachments/assets/fcb45da5-a142-4e9a-a023-727fdbe90a4a" />
+<img width="850" alt="PC VIEW-SHOP" src="https://github.com/user-attachments/assets/fcb45da5-a142-4e9a-a023-727fdbe90a4a" />
 
 
 
 **# Medium View:**
-<img width="935" height="1017" alt="MEDIUM VIEW-HOME" src="https://github.com/user-attachments/assets/d514dd10-dade-4f5b-8b83-96411c7a7fb0" />
+<img width="400" alt="MEDIUM VIEW-HOME" src="https://github.com/user-attachments/assets/d514dd10-dade-4f5b-8b83-96411c7a7fb0" />
 
-<img width="936" height="1021" alt="MEDIUM VIEW-SHOP" src="https://github.com/user-attachments/assets/5ef554e6-ae05-41ac-a9ca-241f9007e400" />
+<img width="400" alt="MEDIUM VIEW-SHOP" src="https://github.com/user-attachments/assets/5ef554e6-ae05-41ac-a9ca-241f9007e400" />
 
 
 

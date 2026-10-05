@@ -7,7 +7,6 @@ Website: [coolmugs](https://storage.googleapis.com/cs351-resume26/index.html)
 
 ***
  
-any significant CSS and JavaScript/React functionality you implemented.
 
 Overall Architecture:
 Coolmugs has a singular index.html file as the entry point. React gets loaded via Vite and makes the app inside the root element. Below is the application structure:
